@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assests/css/style.css" />
+    <title>Criação de API</title>
+  </head>
+  <body>
+    <div class="btnform">
+      <button id="btnOpenModal">abrir Modal de cadastro</button>
+    </div>
+
+    <div id="resultado" class="resultado"></div>
+
+    <div class="modalFormCadastro" id="modalFormCadastro">
+      <form action="">
+        <div class="inputGroup">
+          <input type="text" id="nome" placeholder="nome" />
+          <input type="text" id="email" placeholder="email" />
+          <input type="text" id="telefone" placeholder="telefone" />
+          <input type="text" id="cidade" placeholder="cidade" />
+          <input type="text" id="estado" placeholder="estado" />
+        </div>
+        <div class="btnGroup" id="btnGroup">
+          <button class="btn btnSave" id="btnSave">Cadastro</button>
+          <button class="btn btnAtualizar hide" id="btnAtualizar">
+            Atualizar
+          </button>
+          <button class="btn btnCancelar hide" id="btnCancelar">
+            Cancelar
+          </button>
+        </div>
+
+        <div id="message" class="message"></div>
+      </form>
+    </div>
+
+    <script src="./assests/js/app.js"></script>
+  </body>
+</html>
